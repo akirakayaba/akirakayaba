@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>.t{stroke-dasharray:4000;animation:d 14s linear infinite}@keyframes d{from{stroke-dashoffset:4000}60%,to{stroke-dashoffset:0}}</style>
+<rect width="1000" height="300" rx="10" fill="#f5f5f5"/>
+<text x="56" y="132" font-size="58" fill="#0a0a0a" letter-spacing="2">rahul</text>
+<path d="M58 160h72" stroke="#0a0a0a" stroke-width="2"/>
+<text x="56" y="198" font-size="20" fill="#424242">software / backend developer</text>
+<text x="56" y="230" font-size="15" fill="#858585">systems · maths · chess · games · anime</text>
+<path d="M708 66h28v28h-28zM708 122h28v28h-28zM708 178h28v28h-28zM708 234h28v28h-28zM736 38h28v28h-28zM736 94h28v28h-28zM736 150h28v28h-28zM736 206h28v28h-28zM764 66h28v28h-28zM764 122h28v28h-28zM764 178h28v28h-28zM764 234h28v28h-28zM792 38h28v28h-28zM792 94h28v28h-28zM792 150h28v28h-28zM792 206h28v28h-28zM820 66h28v28h-28zM820 122h28v28h-28zM820 178h28v28h-28zM820 234h28v28h-28zM848 38h28v28h-28zM848 94h28v28h-28zM848 150h28v28h-28zM848 206h28v28h-28zM876 66h28v28h-28zM876 122h28v28h-28zM876 178h28v28h-28zM876 234h28v28h-28zM904 38h28v28h-28zM904 94h28v28h-28zM904 150h28v28h-28zM904 206h28v28h-28z" fill="#e6e6e6"/>
+<rect x="708" y="38" width="224" height="224" fill="none" stroke="#aaaaaa"/>
+<polyline class="t" points="722,52 750,108 778,52 722,80 750,136 722,192 750,248 806,220 862,248 918,220 890,164 918,108 890,52 834,80 890,108 918,52 862,80 806,52 750,80 722,136 750,192 722,248 778,220 834,248 890,220 918,164 862,192 890,248 918,192 890,136 918,80 862,52 806,80 750,52 778,108 834,136 778,164 834,192 806,248 750,220 722,164 778,192 722,220 778,248 834,220 806,164 862,136 806,108 834,52 890,80 918,136 862,108 806,136 862,164 834,108 778,80 722,108 750,164 806,192 778,136 834,164 862,220 918,248 890,192" fill="none" stroke="#171717" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>
