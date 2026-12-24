@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner.svg" width="100%" alt="rahul: software and backend developer"></picture>
 
-<samp>I studied Computer Programming and Analysis (advanced diploma) at Fanshawe College and finished in December 2026. I'm looking for a software or backend developer role.</samp>
+<samp>I studied Computer Programming and Analysis at Fanshawe College and finished in December 2026. I'm looking for a software or backend developer role.</samp>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
