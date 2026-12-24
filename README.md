@@ -27,6 +27,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-f5f5f5?style=for-the-badge&logo=typescript&logoColor=black"><img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Kotlin-f5f5f5?style=for-the-badge&logo=kotlin&logoColor=black"><img src="https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-f5f5f5?style=for-the-badge&logo=python&logoColor=black"><img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL-f5f5f5?style=for-the-badge"><img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge" alt="SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/HTML-f5f5f5?style=for-the-badge&logo=html5&logoColor=black"><img src="https://img.shields.io/badge/HTML-111111?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CSS-f5f5f5?style=for-the-badge&logo=css&logoColor=black"><img src="https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></picture>
 </p>
 
 <samp><b>Backend and data</b></samp>
@@ -37,6 +40,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Express-f5f5f5?style=for-the-badge&logo=express&logoColor=black"><img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/gRPC-f5f5f5?style=for-the-badge"><img src="https://img.shields.io/badge/gRPC-111111?style=for-the-badge" alt="gRPC"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MongoDB-f5f5f5?style=for-the-badge&logo=mongodb&logoColor=black"><img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/.NET-f5f5f5?style=for-the-badge&logo=dotnet&logoColor=black"><img src="https://img.shields.io/badge/.NET-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Entity%20Framework-f5f5f5?style=for-the-badge&logo=dotnet&logoColor=black"><img src="https://img.shields.io/badge/Entity%20Framework-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINQ-f5f5f5?style=for-the-badge&logo=dotnet&logoColor=black"><img src="https://img.shields.io/badge/LINQ-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt="LINQ"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL%20Server-f5f5f5?style=for-the-badge"><img src="https://img.shields.io/badge/SQL%20Server-111111?style=for-the-badge" alt="SQL Server"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-f5f5f5?style=for-the-badge&logo=nodedotjs&logoColor=black"><img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GraphQL-f5f5f5?style=for-the-badge&logo=graphql&logoColor=black"><img src="https://img.shields.io/badge/GraphQL-111111?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/REST%20APIs-f5f5f5?style=for-the-badge"><img src="https://img.shields.io/badge/REST%20APIs-111111?style=for-the-badge" alt="REST APIs"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JSON-f5f5f5?style=for-the-badge&logo=json&logoColor=black"><img src="https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=white" alt="JSON"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/XML-f5f5f5?style=for-the-badge&logo=xml&logoColor=black"><img src="https://img.shields.io/badge/XML-111111?style=for-the-badge&logo=xml&logoColor=white" alt="XML"></picture>
 </p>
 
 <samp><b>Front end, mobile, graphics</b></samp>
@@ -48,6 +60,15 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/.NET%20MAUI-f5f5f5?style=for-the-badge&logo=dotnet&logoColor=black"><img src="https://img.shields.io/badge/.NET%20MAUI-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET MAUI"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/OpenGL-f5f5f5?style=for-the-badge&logo=opengl&logoColor=black"><img src="https://img.shields.io/badge/OpenGL-111111?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Godot-f5f5f5?style=for-the-badge&logo=godotengine&logoColor=black"><img src="https://img.shields.io/badge/Godot-111111?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/jQuery-f5f5f5?style=for-the-badge&logo=jquery&logoColor=black"><img src="https://img.shields.io/badge/jQuery-111111?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/JavaFX-f5f5f5?style=for-the-badge&logo=openjdk&logoColor=black"><img src="https://img.shields.io/badge/JavaFX-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"></picture>
+</p>
+
+<samp><b>Cloud and design</b></samp>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AWS-f5f5f5?style=for-the-badge"><img src="https://img.shields.io/badge/AWS-111111?style=for-the-badge" alt="AWS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/UML-f5f5f5?style=for-the-badge&logo=uml&logoColor=black"><img src="https://img.shields.io/badge/UML-111111?style=for-the-badge&logo=uml&logoColor=white" alt="UML"></picture>
 </p>
 
 ### <samp>Off the clock</samp>
