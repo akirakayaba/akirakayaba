@@ -19,6 +19,7 @@
 
 <samp><b>Languages</b></samp>
 
+<p>
 <img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
 <img src="https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
@@ -26,23 +27,28 @@
 <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
 <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+</p>
 
 <samp><b>Backend and data</b></samp>
 
+<p>
 <img src="https://img.shields.io/badge/ASP.NET%20Core-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core">
 <img src="https://img.shields.io/badge/Spring%20Boot-111111?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
 <img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white" alt="Express">
 <img src="https://img.shields.io/badge/gRPC-111111?style=for-the-badge" alt="gRPC">
 <img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+</p>
 
 <samp><b>Front end, mobile, graphics</b></samp>
 
+<p>
 <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white" alt="React">
 <img src="https://img.shields.io/badge/Angular-111111?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
 <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=white" alt="Android">
 <img src="https://img.shields.io/badge/.NET%20MAUI-111111?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET MAUI">
 <img src="https://img.shields.io/badge/OpenGL-111111?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL">
 <img src="https://img.shields.io/badge/Godot-111111?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot">
+</p>
 
 ### <samp>Off the clock</samp>
 
